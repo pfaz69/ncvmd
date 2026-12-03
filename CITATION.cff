@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Neighborhood-Constrained Variational Mode Decomposition (NCVMD)"
+abstract: >-
+  Python implementations of VMD, MVMD, NCVMD, and VMDMS decomposition with a
+  synthetic toy example for reconstruction tests.
+authors:
+  - family-names: Fazzini
+    given-names: Paolo
+repository-code: "https://github.com/pfaz69/ncvmd"
+url: "https://github.com/pfaz69/ncvmd"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-03"
+keywords:
+  - variational mode decomposition
+  - NCVMD
+  - signal processing
+  - time series
+preferred-citation:
+  type: article
+  title: "Multi-Channel Neighborhood-Constrained Variational Mode Decomposition"
+  authors:
+    - family-names: Fazzini
+      given-names: Paolo
+    - family-names: La Tona
+      given-names: Giuseppe
+    - family-names: Diez
+      given-names: Matteo
+    - family-names: Montuori
+      given-names: Marco
+    - family-names: "Di Piazza"
+      given-names: Maria Carmela
+  journal: Information
+  volume: 17
+  issue: 10
+  start: 970
+  year: 2026
+  doi: 10.3390/info17100970
+  url: "https://doi.org/10.3390/info17100970"

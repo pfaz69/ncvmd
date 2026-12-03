@@ -1,0 +1,29 @@
+{
+  "title": "Neighborhood-Constrained Variational Mode Decomposition (NCVMD)",
+  "description": "Python reference implementation of Neighborhood-Constrained Variational Mode Decomposition (NCVMD) with VMD, MVMD, and VMDMS-related modules, synthetic toy data, and reconstruction tests. See the README for usage and academic citations.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Fazzini, Paolo",
+      "affiliation": ""
+    }
+  ],
+  "keywords": [
+    "variational mode decomposition",
+    "VMD",
+    "multivariate signal decomposition",
+    "NCVMD",
+    "signal processing",
+    "time series"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isDescribedBy",
+      "identifier": "10.3390/info17100970",
+      "identifier_type": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}

@@ -52,6 +52,12 @@ The script prints per-channel reconstruction RMSE for each method. It does not r
 
 If you use code from this repository in academic work, please cite the relevant publication(s) below.
 
+### Software archive (DOI)
+
+Tagged releases of this repository can receive a **DOI** via [Zenodo](https://zenodo.org/) and the [GitHub–Zenodo integration](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content). Metadata for Zenodo is in [`.zenodo.json`](.zenodo.json); machine-readable citation for the repository is in [`CITATION.cff`](CITATION.cff).
+
+After the first GitHub release is archived, add the Zenodo DOI badge and BibTeX from your [Zenodo upload page](https://zenodo.org/) to this section. Until then, cite the **NCVMD** article below when you use the algorithms.
+
 ### NCVMD
 
 If you use **NCVMD**, please cite:
